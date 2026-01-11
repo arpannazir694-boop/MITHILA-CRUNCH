@@ -1,0 +1,63 @@
+body {
+  font-family: 'Baloo Da 2', cursive;
+  background: #fff8f0 url('images/alpona-bg.png') repeat;
+  color: #3b1b0e;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+header {
+  background-color: #a41e11;
+  color: gold;
+  padding: 20px;
+  border-bottom: 5px solid #ffd700;
+}
+
+#products {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding: 20px;
+}
+
+.product {
+  background: #fff;
+  border: 2px solid #ffd700;
+  border-radius: 10px;
+  margin: 10px;
+  padding: 15px;
+  width: 200px;
+}
+
+.product img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+button {
+  background-color: #a41e11;
+  color: gold;
+  border: none;
+  padding: 10px;
+  margin-top: 5px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+button:hover {
+  background-color: #cc2c1c;
+}
+
+#cart {
+  background-color: #fff0e0;
+  padding: 20px;
+  border-top: 3px solid #a41e11;
+}
+
+footer {
+  background-color: #a41e11;
+  color: gold;
+  padding: 10px;
+  margin-top: 20px;
+}
